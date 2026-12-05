@@ -1,0 +1,1 @@
+###This folder documents the final phase of the EnviroCollective Network (ECN) website redesign project, focusing on the delivery of the final WordPress solution, customer feedback, project outcomes, and lessons learned throughout the people-centred design process.
